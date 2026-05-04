@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Dark tile background — same deep leather as the rest of the UI. -->
+  <rect width="32" height="32" rx="5" fill="#1a1008"/>
+
+  <!-- A single closed leather book viewed from the front. -->
+  <rect x="7" y="5" width="18" height="22" rx="1.5" fill="#7a3a20"/>
+  <!-- Spine darker for a touch of depth. -->
+  <rect x="7" y="5" width="2.2" height="22" rx="0.5" fill="#4a2010"/>
+
+  <!-- Gold cover frame (bold) + a fainter inner one for that ornate library feel. -->
+  <rect x="10" y="9"   width="13" height="14" rx="0.5" fill="none" stroke="#e6c688" stroke-width="0.9"/>
+  <rect x="11.5" y="10.5" width="10" height="11" rx="0.3" fill="none" stroke="#e6c688" stroke-width="0.45" opacity="0.65"/>
+
+  <!-- Small gold diamond ornament in the centre of the cover. -->
+  <rect x="15.2" y="15.2" width="1.6" height="1.6" transform="rotate(45 16 16)" fill="#e6c688"/>
+
+  <!-- Red bookmark ribbon hanging from the top. -->
+  <path d="M18 5 L22 5 L22 13 L20 11.5 L18 13 Z" fill="#a23b3b"/>
+</svg>

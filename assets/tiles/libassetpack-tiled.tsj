@@ -1,0 +1,14 @@
+{ "columns":62,
+ "image":"libassetpack-tiled.png",
+ "imageheight":528,
+ "imagewidth":1488,
+ "margin":0,
+ "name":"libassetpack-tiled",
+ "spacing":0,
+ "tilecount":1364,
+ "tiledversion":"1.11.2",
+ "tileheight":24,
+ "tilewidth":24,
+ "type":"tileset",
+ "version":"1.10"
+}
